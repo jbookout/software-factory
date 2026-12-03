@@ -18,6 +18,8 @@ Choose features from the current brief; the shell is a starting point, not a fea
 5. In CARR, call the live `map-architecture` verb before map work. Match the actual approved map style and behavior. Use licensed basemaps and source-backed approximate coordinates. Locator points are not approved navigation entrances. Reconcile project cards with rendered markers, fit all points and separate colliding labels with stems. Sourced community, airport or corridor anchors can provide approximate context without claiming a project footprint.
 6. Build the package with `node capabilities/client-presentation/scripts/build.mjs INPUT.json NEW_OUTPUT_DIRECTORY`. Run `npm run check`, including [browser acceptance](references/acceptance.md), before delivery. Preserve the established or request-bound client portal host and path, including `share.doctorcre.com/<client>/` when applicable. Verify that exact human-facing URL after publication; an underlying hosting-provider URL does not establish delivery at the client portal. Inspect deployment, hosted authentication and persistence statuses; an undeployed package is not client-ready.
 
+A tour packet (the PDF for a tour day) always starts from `assets/tour-packet/template.html` and follows [the tour packet standard](references/tour-packet.md): the same CARR layout, brand and facts-only content for every client.
+
 Hosting and server persistence belong to the destination product. The factory supplies the renderer and synthetic browser tests. The destination owns credentials, deployment authority and product storage. A shared list needs the authenticated same-origin selection contract and tested save/reload/conflict handling. Disabled saving stays visibly unsaved. A working Tour List is not a confirmed appointment.
 
 

@@ -1,0 +1,149 @@
+<!doctype html>
+<!-- CARR tour packet template. Synthetic sample data only. Standard: ../../references/tour-packet.md -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Example Dental · Property Tour · Jan 15, 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#002F6C;--orange:#F57F29;--orange-ink:#B4550F;--ink:#1c2a3a;--muted:#5C6B7C;--line:#d9dee6;--rule:#e9edf2}
+body{font-family:Montserrat,Helvetica,Arial,sans-serif;color:var(--ink);font-size:9.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;padding:.5in .6in .45in;display:flex;flex-direction:column;page-break-after:always;overflow:hidden}
+.page:last-child{page-break-after:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1.5px solid var(--orange);margin-bottom:22px}
+header .carr{height:30px}
+header .client{height:34px}
+footer{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted)}
+.eyebrow{font-weight:700;font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+h1{font-family:Oswald,sans-serif;font-weight:500;color:var(--navy);font-size:28pt;line-height:1.1;margin:2px 0 6px}
+.prepared{font-size:9pt;color:var(--muted);margin-bottom:22px}
+.prepared b{color:var(--navy)}
+.prepared span{margin-left:14px;padding-left:14px;border-left:1px solid var(--line);font-weight:700;color:var(--navy)}
+h2{font-family:Oswald,sans-serif;font-weight:500;color:var(--navy);font-size:14pt;margin-bottom:8px}
+.glance{display:grid;grid-template-columns:1fr 3.1in;gap:22px;margin-bottom:26px}
+.stops{list-style:none}
+.stops li{display:grid;grid-template-columns:62px 30px 1fr;gap:8px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.stops li:first-child{border-top:1px solid var(--line)}
+.stops .time{font-family:Oswald;font-size:12pt;color:var(--navy);line-height:1.3}
+.dot{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--navy);color:var(--navy);font-family:Oswald;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.stops b{display:block;font-family:Oswald;font-weight:500;font-size:12pt;color:var(--navy);line-height:1.25}
+.stops small{color:var(--muted);font-size:8pt}
+.map{position:relative;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#f2f4f7}
+.map img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(1.27) contrast(.92)}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--navy);color:var(--navy);font-family:Oswald;font-size:10pt;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.flag{position:absolute;transform:translate(14px,-50%);background:#fff;border:1.5px solid var(--orange);color:var(--orange-ink);border-radius:10px;padding:1px 8px;font-size:7pt;font-weight:700;white-space:nowrap}
+.credit{position:absolute;right:5px;bottom:3px;font-size:5.5pt;color:var(--muted);background:rgba(255,255,255,.8);padding:0 3px}
+table{width:100%;border-collapse:collapse;font-size:8.5pt}
+th{text-align:left;font-weight:700;color:var(--navy);border-bottom:1.5px solid var(--orange);padding:6px 6px}
+td{padding:8px 6px;border-bottom:1px solid var(--line)}
+th.n,td.n{text-align:right}
+/* stop pages */
+.title{display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:center;margin-bottom:14px}
+.title .dot{width:32px;height:32px;font-size:14pt;border-width:2px}
+.title h1{font-size:22pt;margin:0}
+.title small{display:block;color:var(--muted);font-size:8.5pt}
+.title .when{font-family:Oswald;font-size:13pt;color:var(--orange);text-align:right}
+.media{display:grid;grid-template-columns:1.1fr 1fr;gap:10px;height:2.55in;margin-bottom:14px}
+.media .photo{border-radius:4px;overflow:hidden;position:relative}
+.media .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.stats div{font-family:Oswald;font-size:15pt;color:var(--navy);line-height:1.1}
+.stats small{display:block;font-family:Montserrat;font-size:6.5pt;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.desc{font-size:9.5pt;margin-bottom:8px}
+.directions{font-size:8.5pt;color:var(--navy);font-weight:700;text-decoration:underline;margin-bottom:14px;display:inline-block}
+.notes{flex:1;border:1px solid var(--line);border-radius:4px;padding:8px 12px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,var(--rule) 25px,var(--rule) 26px);background-position:0 30px;margin-bottom:6px}
+.notes h3{font-family:Oswald;font-weight:500;color:var(--navy);font-size:10.5pt}
+.plan{flex:1;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center;margin:10px 0 14px}
+.plan img{max-width:100%;max-height:100%;display:block}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#e4ebf3;color:var(--muted);font-size:8pt}
+</style>
+</head>
+<body>
+
+<!-- 1 · Tour day at a glance -->
+<section class="page">
+  <header><img class="carr" src="../site/carr-logo.png" alt="CARR"><img class="client" src="client-logo.png" alt="Client logo" onerror="this.remove()"></header>
+  <div class="eyebrow">Property Tour · Northtown &amp; Southtown</div>
+  <h1>Tour Day at a Glance</h1>
+  <p class="prepared">Prepared for <b>Dr. Sample Client</b><span>Friday, January 15, 2027</span></p>
+
+  <div class="glance">
+    <ol class="stops">
+      <li><div class="time">9:00 AM</div><div class="dot">1</div><div><b>100 Example Ave</b><small>Northtown, AL 36500</small></div></li>
+      <li><div class="time">10:00 AM</div><div class="dot">2</div><div><b>200 Sample Hwy</b><small>Southtown, AL 36501</small></div></li>
+    </ol>
+    <div class="map" style="height:3.05in">
+      <div class="ph">Tour map · TIGERweb Transportation export</div>
+      <div class="pin" style="left:29.5%;top:17%">1</div><div class="flag" style="left:29.5%;top:17%">Tour starts</div>
+      <div class="pin" style="left:70.2%;top:83.3%">2</div>
+      <div class="credit">U.S. Census Bureau TIGER/Line</div>
+    </div>
+  </div>
+
+  <h2>Side by Side</h2>
+  <table>
+    <thead><tr><th>Stop</th><th>Address</th><th class="n">Price</th><th class="n">Size</th><th class="n">$ / SF</th><th class="n">Built</th><th class="n">Parking</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>100 Example Ave</td><td class="n">$1,000,000</td><td class="n">5,000 SF · 2,500 available</td><td class="n">$200</td><td class="n">Unverified</td><td class="n">Unverified</td></tr>
+      <tr><td>2</td><td>200 Sample Hwy</td><td class="n">$600,000</td><td class="n">±4,000 SF</td><td class="n">$150</td><td class="n">1985</td><td class="n">Unverified</td></tr>
+    </tbody>
+  </table>
+
+  <footer><span>Example Dental · Property Tour</span><span>1</span></footer>
+</section>
+
+<!-- 2 · Stop 1 -->
+<section class="page">
+  <header><img class="carr" src="../site/carr-logo.png" alt="CARR"><img class="client" src="client-logo.png" alt="Client logo" onerror="this.remove()"></header>
+  <div class="title"><div class="dot">1</div><div><h1>100 Example Ave</h1><small>Northtown, AL 36500 · Office</small></div><div class="when">9:00 AM</div></div>
+  <div class="media">
+    <div class="photo"><div class="ph">Property photo</div></div>
+    <div class="map"><div class="ph">Stop map</div><div class="pin" style="left:50%;top:50%">1</div><div class="credit">U.S. Census Bureau TIGER/Line</div></div>
+  </div>
+  <div class="stats">
+    <div>$1,000,000<small>Asking price</small></div>
+    <div>5,000<small>Building SF</small></div>
+    <div>2,500<small>SF available</small></div>
+    <div>$5,000<small>Lease income / mo</small></div>
+    <div>$200<small>Per SF</small></div>
+  </div>
+  <p class="desc">Facts only: building, space offered, occupancy, income and zoning, each from a named source. No advice, questions or commentary.</p>
+  <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=100+Example+Ave+Northtown+AL+36500">Directions in Google Maps ↗</a>
+  <div class="notes"><h3>My Notes</h3></div>
+  <footer><span>Example Dental · Property Tour</span><span>2</span></footer>
+</section>
+
+<!-- 3 · Stop 1 floor plan -->
+<section class="page">
+  <header><img class="carr" src="../site/carr-logo.png" alt="CARR"><img class="client" src="client-logo.png" alt="Client logo" onerror="this.remove()"></header>
+  <div class="title"><div class="dot">1</div><div><h1>Floor Plan</h1><small>100 Example Ave · the space offered is outlined</small></div><div class="when"></div></div>
+  <div class="plan"><div class="ph" style="min-height:5in">Floor plan supplied by the landlord or listing agent</div></div>
+  <div class="notes" style="flex:none;height:1.6in"><h3>My Notes</h3></div>
+  <footer><span>Example Dental · Property Tour</span><span>3</span></footer>
+</section>
+
+<!-- 4 · Stop 2 -->
+<section class="page">
+  <header><img class="carr" src="../site/carr-logo.png" alt="CARR"><img class="client" src="client-logo.png" alt="Client logo" onerror="this.remove()"></header>
+  <div class="title"><div class="dot">2</div><div><h1>200 Sample Hwy</h1><small>Southtown, AL 36501 · Retail</small></div><div class="when">10:00 AM</div></div>
+  <div class="media">
+    <div class="photo"><div class="ph">Property photo</div></div>
+    <div class="map"><div class="ph">Stop map</div><div class="pin" style="left:50%;top:50%">2</div><div class="credit">U.S. Census Bureau TIGER/Line</div></div>
+  </div>
+  <div class="stats">
+    <div>$600,000<small>Asking price</small></div>
+    <div>±4,000<small>Indoor SF</small></div>
+    <div>$150<small>Per SF</small></div>
+    <div>0.40<small>Acres</small></div>
+    <div>1985<small>Year built</small></div>
+  </div>
+  <p class="desc">Facts only: current use, outdoor or covered space, zoning, and listing statements attributed to the listing.</p>
+  <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=200+Sample+Hwy+Southtown+AL+36501">Directions in Google Maps ↗</a>
+  <div class="notes"><h3>My Notes</h3></div>
+  <footer><span>Example Dental · Property Tour</span><span>4</span></footer>
+</section>
+
+</body>
+</html>
