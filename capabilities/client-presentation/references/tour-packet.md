@@ -21,7 +21,7 @@ A tour packet is the printed (PDF) companion to a client's tour day. Every packe
 - No contact names, phone numbers or emails of listing agents, landlords or tenants.
 - A fact not established reads "Unverified", never a guess or a to-do (see [copy and evidence](presentation-standard.md#copy-and-evidence)). Attribute a listing's own claims to the listing.
 - Derived figures are computed from stated numbers. Price / SF is the price over the building size, rounded to whole dollars.
-- A property with existing lease income shows the monthly income and the income per leased SF per year (annual income over the leased SF, to the cent) in the stat row (class `stats six`) and the description. The description names the leased SF and its source. Derive it as the building less the space available only when the source says the rest of the building is leased; otherwise the rate reads "Unverified".
+- A property with existing lease income shows the monthly income and the income per leased SF per year (annual income over the leased SF, to the cent) in the stat row (class `stats six`) and the description. The description names the leased SF and its source. Use the leased SF the source states. Derive it as the building less the space available only when the source says that space is vacant now and the rest of the building is leased. Otherwise the rate reads "Unverified".
 
 ## Maps and images
 
