@@ -49,6 +49,7 @@ th.n,td.n{text-align:right}
 .media .photo{border-radius:4px;overflow:hidden;position:relative}
 .media .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.stats.six{grid-template-columns:repeat(6,1fr)}
 .stats div{font-family:Oswald;font-size:15pt;color:var(--navy);line-height:1.1}
 .stats small{display:block;font-family:Montserrat;font-size:6.5pt;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:3px}
 .desc{font-size:9.5pt;margin-bottom:8px}
@@ -102,12 +103,13 @@ th.n,td.n{text-align:right}
     <div class="photo"><div class="ph">Property photo</div></div>
     <div class="map"><div class="ph">Stop map</div><div class="pin" style="left:50%;top:50%">1</div><div class="credit">U.S. Census Bureau TIGER/Line</div></div>
   </div>
-  <div class="stats">
+  <div class="stats six">
     <div>$1,000,000<small>Asking price</small></div>
     <div>5,000<small>Building SF</small></div>
     <div>2,500<small>SF available</small></div>
     <div>$5,000<small>Lease income / mo</small></div>
-    <div>$200<small>Per SF</small></div>
+    <div>$24.00<small>Income / SF / yr</small></div>
+    <div>$200<small>Price / SF</small></div>
   </div>
   <p class="desc">Facts only: building, space offered, occupancy, income and zoning, each from a named source. No advice, questions or commentary.</p>
   <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=100+Example+Ave+Northtown+AL+36500">Directions in Google Maps ↗</a>

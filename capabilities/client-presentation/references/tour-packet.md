@@ -12,7 +12,7 @@ A tour packet is the printed (PDF) companion to a client's tour day. Every packe
 ## Pages
 
 1. **Tour Day at a Glance**: orange eyebrow `PROPERTY TOUR · <AREA>`, the title, `Prepared for <client> | <weekday, date>`, numbered stops with times beside a tour map, then a **Side by Side** table: Stop, Address, Price, Size, $ / SF, Built, Parking.
-2. **One page per stop**: numbered address heading with city, ZIP and use; the appointment time at the right; the property photo beside a stop map; a five-figure stat row; a short factual description; `Directions in Google Maps ↗` (query is the full street, city, state and ZIP); a ruled **My Notes** area.
+2. **One page per stop**: numbered address heading with city, ZIP and use; the appointment time at the right; the property photo beside a stop map; a stat row of five figures, or six when the property has existing income; a short factual description; `Directions in Google Maps ↗` (query is the full street, city, state and ZIP); a ruled **My Notes** area.
 3. **Supporting pages** follow their stop when supplied: a floor plan or site plan with the offered space marked.
 
 ## Content
@@ -20,7 +20,8 @@ A tour packet is the printed (PDF) companion to a client's tour day. Every packe
 - Facts and data only: itinerary, address, price, size, land, year built, zoning, current use, existing income, photos, plans. No questions to ask, recommendations, pros and cons or commentary. The partners bring the expertise in person.
 - No contact names, phone numbers or emails of listing agents, landlords or tenants.
 - A fact not established reads "Unverified", never a guess or a to-do (see [copy and evidence](presentation-standard.md#copy-and-evidence)). Attribute a listing's own claims to the listing.
-- Derived figures ($ / SF) are computed from the stated price and size and rounded to whole dollars.
+- Derived figures are computed from stated numbers. Price / SF is the price over the building size, rounded to whole dollars.
+- A property with existing lease income shows the monthly income and the income per leased SF per year (annual income over the leased SF, to the cent) in the stat row (class `stats six`) and the description. The description names the leased SF and its source. Use the leased SF the source states. Derive it as the building less the space available only when the source says that space is vacant now and the rest of the building is leased. Otherwise the rate reads "Unverified".
 
 ## Maps and images
 
