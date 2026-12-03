@@ -6,20 +6,20 @@ A tour packet is the printed (PDF) companion to a client's tour day. Every packe
 
 - Navy `#002F6C` carries headings, numbers and rules. Orange `#F57F29` is an accent only: the eyebrow line, the header rule, table header rules, appointment times and the "Tour starts" flag. Never orange body text or orange backgrounds.
 - Oswald for headings and figures, Montserrat for body, both from Google Fonts as on the client site.
-- White pages. The CARR logo (`assets/site/carr-logo.png`) sits top left on every page. The client's approved logo sits top right, the same file the client site uses. Omit it when none is approved; never make one.
+- White pages. The CARR logo (`assets/site/carr-logo.png`) sits top left on every page. The client's approved logo sits top right, the same file the client site uses, saved as `client-logo.png` beside the packet. Omit it when none is approved; never make one. Copy `carr-logo.png` beside the packet too when building outside this folder.
 - Footer on every page: `<Client practice> · Property Tour` and the page number.
 
 ## Pages
 
 1. **Tour Day at a Glance**: orange eyebrow `PROPERTY TOUR · <AREA>`, the title, `Prepared for <client> | <weekday, date>`, numbered stops with times beside a tour map, then a **Side by Side** table: Stop, Address, Price, Size, $ / SF, Built, Parking.
-2. **One page per stop**: numbered address heading with city, ZIP and use; the appointment time at the right; the property photo beside a stop map; a five-figure stat row; a short factual description; `Directions in Google Maps ↗`; a ruled **My Notes** area.
+2. **One page per stop**: numbered address heading with city, ZIP and use; the appointment time at the right; the property photo beside a stop map; a five-figure stat row; a short factual description; `Directions in Google Maps ↗` (query is the full street, city, state and ZIP); a ruled **My Notes** area.
 3. **Supporting pages** follow their stop when supplied: a floor plan or site plan with the offered space marked.
 
 ## Content
 
 - Facts and data only: itinerary, address, price, size, land, year built, zoning, current use, existing income, photos, plans. No questions to ask, recommendations, pros and cons or commentary. The partners bring the expertise in person.
 - No contact names, phone numbers or emails of listing agents, landlords or tenants.
-- A fact not established reads "Confirm on site", never a guess. Attribute a listing's own claims to the listing.
+- A fact not established reads "Unverified", never a guess or a to-do (see [copy and evidence](presentation-standard.md#copy-and-evidence)). Attribute a listing's own claims to the listing.
 - Derived figures ($ / SF) are computed from the stated price and size and rounded to whole dollars.
 
 ## Maps and images
